@@ -1,0 +1,1095 @@
+/* About Section */<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AlHejin Clinic Riyadh - Acupuncture, Dermatology & Dental Specialists</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #e0e0e0;
+            background: linear-gradient(135deg, #2a2a2a 0%, #1a1a1a 100%);
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        header {
+            background: rgba(42, 42, 42, 0.95);
+            backdrop-filter: blur(10px);
+            padding: 1rem 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+            transition: all 0.3s ease;
+            border-bottom: 1px solid rgba(184, 134, 11, 0.2);
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 2rem;
+            font-weight: 700;
+            background: linear-gradient(45deg, #b8860b, #d4af37);
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-decoration: none;
+        }
+
+        .logo .riyadh {
+            font-size: 1rem;
+            font-weight: 400;
+        }
+
+        .nav-links {
+            display: none;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #e0e0e0;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .nav-links a:hover {
+            color: #b8860b;
+            transform: translateY(-2px);
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: linear-gradient(45deg, #b8860b, #d4af37);
+            transition: width 0.3s ease;
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        /* Hero Section */
+        .hero {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden;
+    color: white;
+}
+
+.hero-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* makes video behave like background */
+    z-index: 0;
+}
+
+.hero::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(0, 0, 0, 0.4); /* dark overlay for readability */
+    z-index: 1;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2; /* keeps text on top */
+}
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+            animation: fadeInUp 1s ease-out;
+            text-align: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            margin-bottom: 2rem;
+            opacity: 0.95;
+            animation: fadeInUp 1s ease-out 0.3s both;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            animation: fadeInUp 1s ease-out 0.6s both;
+        }
+
+        .btn {
+            padding: 15px 30px;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            text-decoration: none;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn-primary {
+            background: rgba(255, 255, 255, 0.2);
+            color: white;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            backdrop-filter: blur(10px);
+        }
+
+        .btn-primary:hover {
+            background: rgba(255, 255, 255, 0.3);
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+        }
+
+        .btn-secondary {
+            background: white;
+            color: #667eea;
+            border: 2px solid white;
+        }
+
+        .btn-secondary:hover {
+            background: transparent;
+            color: white;
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Services Section */
+        .services {
+            background: #2a2a2a;
+            padding: 100px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+            background: linear-gradient(45deg, #b8860b, #d4af37);
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 4rem;
+        }
+
+        .service-card {
+            background: linear-gradient(135deg, rgba(42, 42, 42, 0.9), rgba(26, 26, 26, 0.7));
+            backdrop-filter: blur(10px);
+            padding: 2.5rem;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            transition: all 0.3s ease;
+            border: 1px solid rgba(184, 134, 11, 0.2);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(184, 134, 11, 0.1), transparent);
+            transition: left 0.5s ease;
+        }
+
+        .service-card:hover::before {
+            left: 100%;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+        }
+
+        .service-icon {
+            font-size: 3rem;
+            margin-bottom: 1.5rem;
+            background: linear-gradient(45deg, #b8860b, #d4af37);
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .service-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            color: #e0e0e0;
+        }
+
+        .service-card p {
+            color: #b0b0b0;
+            margin-bottom: 1.5rem;
+        }
+
+        .service-list {
+            list-style: none;
+            text-align: left;
+        }
+
+        .service-list li {
+            padding: 0.5rem 0;
+            color: #c0c0c0;
+            position: relative;
+            padding-left: 1.5rem;
+        }
+
+        .service-list li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: #b8860b;
+            font-weight: bold;
+        }
+
+        /* Gallery Section */
+        .gallery-section {
+            background: #1a1a1a;
+            padding: 100px 0;
+        }
+
+        .gallery-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .slideshow-wrapper {
+            position: relative;
+            background: linear-gradient(135deg, rgba(184, 134, 11, 0.1), rgba(139, 69, 19, 0.1));
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+            border: 2px solid rgba(184, 134, 11, 0.2);
+            height: 500px;
+        }
+
+        .slideshow-container {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+        }
+
+        .slide {
+            position: absolute;
+            top: 0;
+            left: 100%;
+            width: 100%;
+            height: 100%;
+            transition: all 0.8s ease-in-out;
+            opacity: 0;
+        }
+
+        .slide.active {
+            left: 0;
+            opacity: 1;
+        }
+
+        .slide.prev {
+            left: -100%;
+            opacity: 0;
+        }
+
+        .slide img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 18px;
+        }
+
+        .gallery-title {
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+            background: linear-gradient(45deg, #b8860b, #d4af37);
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .gallery-description {
+            color: #b0b0b0;
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+        }
+
+        .slide-indicators {
+            position: absolute;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            gap: 10px;
+            z-index: 10;
+        }
+
+        .indicator {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: rgba(184, 134, 11, 0.5);
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .indicator.active {
+            background: #b8860b;
+            transform: scale(1.2);
+        }
+        .about {
+            background: linear-gradient(135deg, #1a1a1a, #2a2a2a);
+            padding: 100px 0;
+        }
+
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .about-text h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1.5rem;
+            background: linear-gradient(45deg, #b8860b, #d4af37);
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .about-text p {
+            font-size: 1.1rem;
+            color: #b0b0b0;
+            margin-bottom: 1.5rem;
+        }
+
+        .about-image {
+            position: relative;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+        }
+
+        .about-image::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(135deg, rgba(184, 134, 11, 0.3), rgba(139, 69, 19, 0.3));
+            z-index: 2;
+        }
+
+        .placeholder-image {
+            width: 100%;
+            height: 400px;
+            background: linear-gradient(135deg, #b8860b, #d4af37);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.2rem;
+            position: relative;
+        }
+
+        /* Contact Section */
+        .contact {
+            background: #2a2a2a;
+            padding: 100px 0;
+        }
+
+        .contact-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+        }
+
+        .contact-info h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            color: #e0e0e0;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 1.5rem;
+            padding: 1rem;
+            background: linear-gradient(135deg, rgba(184, 134, 11, 0.1), rgba(139, 69, 19, 0.1));
+            border-radius: 10px;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .contact-item:hover {
+            transform: translateX(10px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        }
+
+        .contact-icon {
+            font-size: 1.5rem;
+            margin-right: 1rem;
+            color: #b8860b;
+        }
+
+        .contact-form {
+            background: linear-gradient(135deg, rgba(184, 134, 11, 0.1), rgba(139, 69, 19, 0.1));
+            padding: 2rem;
+            border-radius: 20px;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: #e0e0e0;
+            font-weight: 500;
+        }
+
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid rgba(184, 134, 11, 0.3);
+            border-radius: 10px;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            background: #1a1a1a;
+            color: #e0e0e0;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: #b8860b;
+            box-shadow: 0 0 10px rgba(184, 134, 11, 0.3);
+        }
+
+        .form-group textarea {
+            height: 120px;
+            resize: vertical;
+        }
+
+        /* Footer */
+        footer {
+            background: linear-gradient(135deg, #333, #444);
+            color: white;
+            padding: 3rem 0 1rem;
+            text-align: center;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-section h4 {
+            margin-bottom: 1rem;
+            color: #b8860b;
+        }
+
+        .footer-section p,
+        .footer-section a {
+            color: #b0b0b0;
+            text-decoration: none;
+            line-height: 1.8;
+        }
+
+        .footer-section a:hover {
+            color: #e0e0e0;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid #555;
+            padding-top: 1rem;
+            color: #888;
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .hero p {
+                font-size: 1.1rem;
+            }
+
+            .cta-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .about-content {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .contact-content {
+                grid-template-columns: 1fr;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav class="container">
+            <a href="#" class="logo">AlHejin Clinic <span class="riyadh">Riyadh</span></a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+<section id="home" class="hero">
+  <video autoplay muted loop playsinline class="hero-video">
+    <source src="VID_20250901_144952_997.mp4" type="video/mp4">
+  </video>
+
+  <div class="container">
+    <div class="hero-content">
+      <h1>AlHejin Clinic Riyadh</h1>
+      <p>Comprehensive Healthcare Excellence</p>
+      <p>Acupuncture • Advanced Dermatology • Modern Dental Care</p>
+      <div class="cta-buttons">
+        <a href="#contact" class="btn btn-primary">Book Consultation</a>
+        <a href="#services" class="btn btn-secondary">Our Services</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">Our Specialized Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">🔆</div>
+                    <h3>Laser Hair Removal</h3>
+                    <p>Advanced laser technology for safe, effective, and long-lasting hair removal treatments for all skin types.</p>
+                    <ul class="service-list">
+                        <li>Full Body Hair Removal</li>
+                        <li>Facial Hair Removal</li>
+                        <li>Underarm Hair Removal</li>
+                        <li>Bikini Area Treatment</li>
+                        <li>Leg Hair Removal</li>
+                        <li>Brazilian Hair Removal</li>
+                        <li>Male Hair Removal</li>
+                        <li>Touch-up Sessions</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">✨</div>
+                    <h3>Advanced Dermatology</h3>
+                    <p>Comprehensive skin care solutions using cutting-edge technology and proven medical beauty enhancements.</p>
+                    <ul class="service-list">
+                        <li>Laser Skin Resurfacing</li>
+                        <li>IPL Photofacials</li>
+                        <li>Fractional Laser Treatments</li>
+                        <li>Acne Scar Removal</li>
+                        <li>Pigmentation Treatment</li>
+                        <li>Anti-aging Laser Therapy</li>
+                        <li>Botox Treatments</li>
+                        <li>Dermal Fillers</li>
+                        <li>Thread Lifts</li>
+                        <li>Dermatological Consultations</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">🎯</div>
+                    <h3>Acupuncture & Traditional Massage</h3>
+                    <p>Ancient healing techniques practiced by licensed professionals to restore balance and promote natural healing.</p>
+                    <ul class="service-list">
+                        <li>Pain Management</li>
+                        <li>Stress & Anxiety Relief</li>
+                        <li>Cosmetic Acupuncture</li>
+                        <li>Fertility Support</li>
+                        <li>Digestive Health</li>
+                        <li>Sleep Disorders</li>
+                        <li>Therapeutic Massage</li>
+                        <li>Migraine Treatment</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">🦷</div>
+                    <h3>Modern Dental Care</h3>
+                    <p>Complete dental services combining advanced technology with personalized care for optimal oral health.</p>
+                    <ul class="service-list">
+                        <li>Preventive Dentistry</li>
+                        <li>Cosmetic Dentistry</li>
+                        <li>Teeth Whitening</li>
+                        <li>Dental Implants</li>
+                        <li>Root Canal Therapy</li>
+                        <li>Orthodontics & Braces</li>
+                        <li>Periodontal Treatment</li>
+                        <li>Emergency Dental Care</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+<section id="gallery" class="gallery-section">
+  <div class="container">
+    <h2 class="section-title">Our Clinic Gallery</h2>
+    <div class="gallery-container">
+      <div class="gallery-title">Experience AlHejin Clinic Riyadh</div>
+      <div class="gallery-description">
+        Explore our state-of-the-art facilities and see our expert treatments in action
+      </div>
+      <div class="slideshow-wrapper">
+        <div class="slideshow-container" id="slideshow">
+          <div class="slide active">
+            <img src="https://i.postimg.cc/gcvVknZ3/RUID5ae1c513f6194eb7b0426ed7d143afbc.jpg" alt="Modern Reception Area">
+          </div>
+          <div class="slide">
+            <img src="https://i.postimg.cc/c40QK0R2/RUID32926269e2f74964ae307f58424fdeda.jpg" alt="Treatment Room">
+          </div>
+          <div class="slide">
+            <img src="https://i.postimg.cc/pL181jwM/RUIDb5a64888c5ae4353b16a1e30074596a4.jpg" alt="Relaxation Space">
+          </div>
+          <div class="slide">
+            <img src="https://i.postimg.cc/zfshqrDd/RUID5b06d179c63c4781a39344fe46789cc9.jpg" alt="Laser Equipment">
+          </div>
+          <div class="slide">
+            <img src="https://i.postimg.cc/xCLzC4c9/RUID953a2c44e91748748845837b4c7fd612.jpg" alt="Laser Hair Removal Treatment">
+          </div>
+          <div class="slide">
+            <img src="https://i.postimg.cc/0yrKmQbW/RUID95de4249755949babe07f90db553eebc.jpg" alt="Laser Skin Treatment">
+          </div>
+          <div class="slide">
+            <img src="https://i.postimg.cc/fTgmJnCv/RUIDa698999daba146f1aed18268be13b94c.jpg" alt="Waiting Lounge">
+          </div>
+          <div class="slide">
+            <img src="https://i.postimg.cc/1tBwVSQn/RUID713c91a735924c8b9f759ebbed3913fe.jpg" alt="Acupuncture Model">
+          </div>
+          <div class="slide">
+            <img src="https://i.postimg.cc/fR3bxNxt/RUIDec944033e66a468fb68881fd9e166e6a.jpg" alt="Ear Acupuncture">
+          </div>
+          <div class="slide">
+            <img src="https://i.postimg.cc/SKxjJMg4/RUID1313d0b78e32421d8737db66503b6f77.jpg" alt="Before Lip Treatment">
+          </div>
+          <div class="slide">
+            <img src="https://i.postimg.cc/hjHGy3c4/RUID26ea9f794f4341ba9add6e512cf29cfe.jpg" alt="After Lip Treatment">
+          </div>
+          <div class="slide">
+            <img src="https://i.postimg.cc/TwG8FNq7/RUIDb0fd9edab57d4f9cbb5dce1b22cd8d28.jpg" alt="Before Nose thread lift & Cheek filler Enhancement">
+          </div>
+          <div class="slide">
+            <img src="https://i.postimg.cc/15ZmvdN0/RUID331a47c8a80e4e57b313889fad6840e0.jpg" alt="After Nose thread lift & Cheek filler Enhancement">
+          </div>
+          <div class="slide">
+            <img src="https://i.postimg.cc/PqNTLsBH/RUIDed5b3b9ebe26430a802f1c9840dae785.jpg" alt="Acupuncture Treatment">
+          </div>
+        </div>
+        <div class="slide-indicators">
+          <div class="indicator active" onclick="currentSlide(1)"></div>
+          <div class="indicator" onclick="currentSlide(2)"></div>
+          <div class="indicator" onclick="currentSlide(3)"></div>
+          <div class="indicator" onclick="currentSlide(4)"></div>
+          <div class="indicator" onclick="currentSlide(5)"></div>
+          <div class="indicator" onclick="currentSlide(6)"></div>
+          <div class="indicator" onclick="currentSlide(7)"></div>
+          <div class="indicator" onclick="currentSlide(8)"></div>
+          <div class="indicator" onclick="currentSlide(9)"></div>
+          <div class="indicator" onclick="currentSlide(10)"></div>
+          <div class="indicator" onclick="currentSlide(11)"></div>
+          <div class="indicator" onclick="currentSlide(12)"></div>
+          <div class="indicator" onclick="currentSlide(13)"></div>
+          <div class="indicator" onclick="currentSlide(14)"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>Excellence in Integrated Healthcare</h2>
+                    <p>At AlHejin Clinic Riyadh, we provide comprehensive healthcare services combining traditional healing methods with cutting-edge modern medicine. Our multidisciplinary approach ensures you receive the best possible care under one roof.</p>
+                    <p>From ancient acupuncture techniques to advanced laser dermatology and complete dental care, our experienced specialists work together to address most of your health and beauty concerns.</p>
+                    <p>Located in the heart of Riyadh, we're committed to delivering the best positive results with a personal touch, ensuring every patient receives individualized attention and exceptional outcomes.</p>
+                </div>
+                <div class="about-image">
+                    <div class="placeholder-image">
+                        Professional Medical Environment
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Schedule Your Consultation</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Visit Our Clinic</h3>
+                    <div class="contact-item" onclick="window.open('https://maps.app.goo.gl/HG6gqojCVwyFAs5BA', '_blank')">
+                        <span class="contact-icon">📍</span>
+                        <div>
+                            <strong>Address</strong><br>
+                            2173 King Abdulaziz Rd، 7905،<br>
+                            King Abdullah Ibn Abdul Aziz Rd,<br>
+                            Riyadh 12434, Saudi Arabia
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <span class="contact-icon">📞</span>
+                        <div>
+                            <strong>Phone</strong><br>
+                            011 210 0800<br>
+                            <strong>Mobile:</strong> 050 318 8424
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <span class="contact-icon">✉️</span>
+                        <div>
+                            <strong>Email</strong><br>
+                            alhejinriyadh1@gmail.com
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <span class="contact-icon">⏰</span>
+                        <div>
+                            <strong>Working Hours (Saturday - Thursday)</strong><br>
+                            <strong>Laser & Acupuncture & Massage:</strong> 1:00 PM - 10:00 PM<br>
+                            <strong>Derma:</strong> 3:00 PM - 10:00 PM<br>
+                            <strong>Dental:</strong> 2:00 PM - 9:00 PM<br>
+                            <em>Friday: Closed</em>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <h3>Book Your Appointment</h3>
+                    <form>
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="service">Service Interest</label>
+                            <select id="service" name="service">
+                                <option value="">Select a service</option>
+                                <option value="acupuncture">Acupuncture & Massage</option>
+                                <option value="dermatology">Dermatology Consultation</option>
+                                <option value="laser">Laser Treatments</option>
+                                <option value="hair-removal">Laser Hair Removal</option>
+                                <option value="dental">Dental Care</option>
+                                <option value="multiple">Multiple Services</option>
+                                <option value="consultation">General Consultation</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Message / Special Requests</label>
+                            <textarea id="message" name="message" placeholder="Please describe your concerns or questions..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary">Submit Appointment Request</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>AlHejin Clinic Riyadh</h4>
+                    <p>Your premier destination for integrated healthcare in Riyadh, combining traditional healing with modern medical excellence.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Our Specialties</h4>
+                    <p>Acupuncture & Massage</p>
+                    <p>Advanced Dermatology</p>
+                    <p>Laser Hair Removal</p>
+                    <p>Complete Dental Care</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <p>Pain Management</p>
+                    <p>Skin Rejuvenation</p>
+                    <p>Cosmetic Dentistry</p>
+                    <p>Beauty Enhancements</p>
+                </div>Derma Medical Clinic</h4>
+                    <p>Integrating traditional acupuncture with modern dermatological excellence for comprehensive health and beauty solutions.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <p><a href="#services">Our Services</a></p>
+                    <p><a href="#about">About Us</a></p>
+                    <p><a href="#contact">Contact & Hours</a></p>
+                    <p><a href="#">Patient Portal</a></p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Specialties</h4>
+                    <p>Laser Treatments</p>
+                    <p>Cosmetic Acupuncture</p>
+                    <p>Pain Management</p>
+                    <p>Skin Rejuvenation</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 AcuDerma Medical Clinic. All rights reserved. | Licensed Medical Facility</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Header scroll effect
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 100) {
+                header.style.background = 'rgba(42, 42, 42, 0.98)';
+                header.style.boxShadow = '0 4px 30px rgba(0, 0, 0, 0.4)';
+            } else {
+                header.style.background = 'rgba(42, 42, 42, 0.95)';
+                header.style.boxShadow = '0 4px 20px rgba(0, 0, 0, 0.3)';
+            }
+        });
+
+        // Slideshow functionality
+        let currentSlideIndex = 0;
+        let slideInterval;
+        let isSlideShowActive = false;
+
+        function nextSlide() {
+            const slides = document.querySelectorAll('.slide');
+            const indicators = document.querySelectorAll('.indicator');
+            
+            // Remove active class from current slide and indicator
+            slides[currentSlideIndex].classList.remove('active');
+            slides[currentSlideIndex].classList.add('prev');
+            indicators[currentSlideIndex].classList.remove('active');
+            
+            // Move to next slide
+            currentSlideIndex = (currentSlideIndex + 1) % slides.length;
+            
+            // Add active class to new slide and indicator
+            slides[currentSlideIndex].classList.add('active');
+            slides[currentSlideIndex].classList.remove('prev');
+            indicators[currentSlideIndex].classList.add('active');
+            
+            // Reset prev class for all slides after animation
+            setTimeout(() => {
+                slides.forEach(slide => {
+                    if (!slide.classList.contains('active')) {
+                        slide.classList.remove('prev');
+                    }
+                });
+            }, 800);
+        }
+
+        function currentSlide(n) {
+            if (!isSlideShowActive) return;
+            
+            const slides = document.querySelectorAll('.slide');
+            const indicators = document.querySelectorAll('.indicator');
+            
+            // Remove active classes
+            slides[currentSlideIndex].classList.remove('active');
+            indicators[currentSlideIndex].classList.remove('active');
+            
+            // Set new slide
+            currentSlideIndex = n - 1;
+            
+            // Add active classes
+            slides[currentSlideIndex].classList.add('active');
+            indicators[currentSlideIndex].classList.add('active');
+            
+            // Restart interval
+            clearInterval(slideInterval);
+            slideInterval = setInterval(nextSlide, 3000);
+        }
+
+        function startSlideshow() {
+            if (isSlideShowActive) return;
+            
+            isSlideShowActive = true;
+            slideInterval = setInterval(nextSlide, 3000);
+        }
+
+        function stopSlideshow() {
+            clearInterval(slideInterval);
+            isSlideShowActive = false;
+        }
+
+        // Intersection Observer for auto-starting slideshow
+        const galleryObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    startSlideshow();
+                } else {
+                    stopSlideshow();
+                }
+            });
+        }, {
+            threshold: 0.3
+        });
+
+        // Observe gallery section when page loads
+        document.addEventListener('DOMContentLoaded', () => {
+            const gallerySection = document.querySelector('.gallery-section');
+            if (gallerySection) {
+                galleryObserver.observe(gallerySection);
+            }
+        });
+
+        // Form submission
+        document.querySelector('form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for your appointment request! We will contact you within 24 hours to confirm your booking.');
+        });
+
+        // Add animation to service cards on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.service-card').forEach(card => {
+            card.style.opacity = '0';
+            card.style.transform = 'translateY(30px)';
+            card.style.transition = 'all 0.6s ease-out';
+            observer.observe(card);
+        });
+    </script>
+</body>
+</html>
